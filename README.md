@@ -1,5 +1,7 @@
 # [Last Return](https://last-return.sknol.com)
 
+[![Play on AI Arcade](https://aiarcade.games/badge/last-return.svg)](https://aiarcade.games/play/last-return)
+
 A first-person horror game where a handheld LiDAR scanner is the only way to see.
 
 <img alt="Pump Hall B, as the scanner sees it" height="250" src="docs/screenshots/pump-hall.jpg" width="500"/><img alt="It hears you." height="250" src="docs/screenshots/hollow.jpg" width="500"/>
